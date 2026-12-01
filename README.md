@@ -1,8 +1,8 @@
 <h1 align="center">Hey, I'm Daniel 👋</h1>
-<h3 align="center">Aspiring Backend Software Engineer · CS Student · Builder</h3>
+<h3 align="center"> Aspiring Backend/AI Engineer · CS Senior · Builder</h3>
 
 <p align="center">
-  I build clean, secure APIs and well-structured data models, and I'm building AI agents in TypeScript.
+  I build clean, secure backend and AI solutions with well-structured data models and AI agents.
 </p>
 
 <p align="center">
