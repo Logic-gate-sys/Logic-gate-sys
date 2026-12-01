@@ -36,10 +36,9 @@
 
 ### Focus Areas
 
-- **Backend & APIs:** Secure, modular services in TypeScript/Express and Go, with fine-grained authorization (RBAC and ABAC).
-- **AI Agentic Workflows:** Production-grade agents with robust harnesses, RAG, context engineering, tool design, and evals.
+- **Backend & APIs** — Secure, modular services in TypeScript/Express and Go, with fine-grained authorization (RBAC & ABAC).
+- **AI Agentic Workflows** — Production-grade agents built on solid harnesses: RAG, context engineering, tool design, and rigorous evals.
 
-> After a deep detour through blockchain and smart contracts, I'm now focused on web2 software engineering. That detour taught me more about systems design than I expected.
-
+> I spent a while deep in blockchain and smart contracts before circling back to web2 engineering — a detour that taught me more about systems design than I expected going in.
 
 
