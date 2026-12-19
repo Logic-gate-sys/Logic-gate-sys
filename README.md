@@ -1,5 +1,5 @@
 <h1 align="center">Hey, I'm Daniel 👋</h1>
-<h3 align="center"> Aspiring Backend/AI Engineer · CS Senior · Builder</h3>
+<h3 align="center"> Backend Developer · CS Senior · Builder</h3>
 
 <p align="center">
   I build clean, secure backend and AI solutions with well-structured data models and AI agents.
